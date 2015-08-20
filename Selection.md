@@ -1,10 +1,10 @@
-Click a block to select it. Air is not selected.
+Click a block to select it.
 
 Click on another to replace the selection(s) with another.
 
 Click on nothing (sky, or just far) to clear the selection(s).
 
-Shift-click to select a region.
+Shift-click to select a region. Air is not selected.
 
 Ctrl-click to add a block to the selection(s).
 
